@@ -1,0 +1,6 @@
+<nav class="back"><a href="<%- url_for('/') %>">&larr; <%= config.author %></a></nav>
+<article class="post">
+  <h1 class="page-title"><%= page.title %></h1>
+  <p class="post-date"><time datetime="<%= date_xml(page.date) %>"><%= date(page.date) %></time></p>
+  <%- page.content %>
+</article>

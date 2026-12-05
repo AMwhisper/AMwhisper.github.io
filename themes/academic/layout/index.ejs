@@ -1,0 +1,14 @@
+<%# Fallback list layout: used for the blog index and archive pages. %>
+<nav class="back"><a href="<%- url_for('/') %>">&larr; <%= config.author %></a></nav>
+<h1 class="page-title"><%= is_archive() ? 'Archives' : 'Writing' %></h1>
+<ul class="post-list">
+  <% page.posts.each(function (post) { %>
+    <li>
+      <time datetime="<%= date_xml(post.date) %>"><%= date(post.date) %></time>
+      <a href="<%- url_for(post.path) %>"><%= post.title || '(untitled)' %></a>
+    </li>
+  <% }) %>
+</ul>
+<% if (page.total > 1) { %>
+<nav class="pager"><%- paginator({ prev_text: '&larr; Newer', next_text: 'Older &rarr;' }) %></nav>
+<% } %>

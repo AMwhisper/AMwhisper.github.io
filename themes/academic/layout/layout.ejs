@@ -1,0 +1,30 @@
+<%
+  var isHome = is_home() || page.path === 'index.html';
+  var pageTitle = isHome ? config.title : (is_archive() ? 'Archives' : page.title);
+  var fullTitle = pageTitle && !isHome ? pageTitle + ' | ' + config.title : config.title;
+%>
+<!DOCTYPE html>
+<html lang="<%= config.language || 'en' %>">
+<head>
+  <meta charset="utf-8">
+  <script>try{var t=localStorage.getItem("theme");if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+  <title><%= fullTitle %></title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="<%= config.author %>">
+  <meta name="color-scheme" content="light dark">
+  <%- open_graph({ description: page.description || config.description }) %>
+  <link rel="icon" href="<%- url_for('/favicon.svg') %>" type="image/svg+xml">
+  <%- css('css/main') %>
+</head>
+<body>
+  <button type="button" class="theme-toggle" aria-label="Toggle dark mode" title="Toggle dark mode">
+    <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+    <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3M4.6 4.6l2.1 2.1M17.3 17.3l2.1 2.1M4.6 19.4l2.1-2.1M17.3 6.7l2.1-2.1"/></svg>
+  </button>
+  <main class="page">
+    <%- body %>
+    <footer class="footer">&copy; <%= date(new Date(), 'YYYY') %> <%= config.author %></footer>
+  </main>
+  <%- js('js/theme-toggle') %>
+</body>
+</html>
