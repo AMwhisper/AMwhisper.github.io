@@ -1,6 +1,6 @@
 // Light/dark toggle. The saved choice is applied before paint by an inline
-// script in <head> (see scripts/inject-site-assets.js); without a saved
-// choice the site follows the system setting.
+// script in <head> (layout.ejs); without a saved choice the site follows the
+// system setting.
 (function () {
   var root = document.documentElement;
   var button = document.querySelector('.theme-toggle');
@@ -13,8 +13,7 @@
   }
 
   function syncLabel() {
-    var dark = currentTheme() === 'dark';
-    var label = dark ? 'Switch to light mode' : 'Switch to dark mode';
+    var label = currentTheme() === 'dark' ? 'Switch to light mode' : 'Switch to dark mode';
     button.setAttribute('aria-label', label);
     button.setAttribute('title', label);
   }

@@ -3,29 +3,23 @@ title: Professional Profile
 date: 2026-06-06 00:00:00
 ---
 
-<section class="professional-hero">
-  <div class="hero-copy">
-    <!-- <p class="eyebrow">Professional Portfolio</p> -->
-    <h1>Jingqi Mei</h1>
-    <p class="summary">M.S. student in Electrical and Computer Engineering at Northeastern University, working on robot learning and hierarchical robot control.</p>
-    <div class="profile-actions">
-      <a href="/cv/">View CV</a>
-      <a href="/projects/">Review Projects</a>
-      <a href="#publications-reports">Reports</a>
-      <a href="https://github.com/AMwhisper" target="_blank" rel="noopener">GitHub Profile</a>
+<header class="header">
+  <div class="header-text">
+    <h1 class="name">Jingqi Mei</h1>
+    <p class="tagline">M.S. student in Electrical and Computer Engineering at Northeastern University, working on robot learning and hierarchical robot control.</p>
+    <div class="bio">
+      <p>I am an M.S. student in Electrical and Computer Engineering at Northeastern University, concentrating in Computer Vision, Machine Learning, and Algorithms (CVMLA). I started the program in September 2026.</p>
+      <p>My current work centers on robot learning. I am building <a href="#cerebel">Cerebel</a>, the middle layer of a hierarchical robot control system inspired by the brain–cerebellum–spinal cord organization of mammalian motor control. I plan to apply to Ph.D. programs in robotics.</p>
+      <p>Before graduate school, I worked on embedded and perception systems for robotics competitions, including a real-time auto-aiming system, a wheel-legged biped robot, and ROS2–STM32 communication. My toolkit includes Python, C, PyTorch, ROS2, OpenCV, CUDA, Linux, NVIDIA Jetson, and STM32.</p>
     </div>
+    <nav class="links">
+      <a href="/cv/">CV</a><span class="sep">/</span><a href="#projects">Projects</a><span class="sep">/</span><a href="#publications-reports">Reports</a><span class="sep">/</span><a href="https://github.com/AMwhisper" target="_blank" rel="noopener">GitHub</a>
+    </nav>
   </div>
-  <a class="profile-photo-link" href="/images/profile.jpg" data-fancybox="gallery" data-caption="Jingqi Mei"><img class="profile-photo" src="/images/profile.jpg" alt="Portrait of Jingqi Mei"></a>
-</section>
+  <a class="avatar" href="/images/profile.jpg"><img src="/images/profile.jpg" alt="Portrait of Jingqi Mei"></a>
+</header>
 
-<section class="professional-section">
-  <h2>About</h2>
-  <p>I am an M.S. student in Electrical and Computer Engineering at Northeastern University, concentrating in Computer Vision, Machine Learning, and Algorithms (CVMLA). I started the program in September 2026.</p>
-  <p>My current work centers on robot learning. I am building <a class="inline-link" href="/projects/#cerebel">Cerebel</a>, the middle layer of a hierarchical robot control system inspired by the brain–cerebellum–spinal cord organization of mammalian motor control. I plan to apply to Ph.D. programs in robotics.</p>
-  <p>Before graduate school, I worked on embedded and perception systems for robotics competitions, including a real-time auto-aiming system, a wheel-legged biped robot, and ROS2–STM32 communication. My toolkit includes Python, C, PyTorch, ROS2, OpenCV, CUDA, Linux, NVIDIA Jetson, and STM32.</p>
-</section>
-
-<section class="professional-section interests-section">
+<section class="section">
   <h2>Research Interests</h2>
   <ul class="interest-list">
     <li>Robot learning</li>
@@ -35,27 +29,152 @@ date: 2026-06-06 00:00:00
   </ul>
 </section>
 
-<section class="professional-section education-section">
+<section class="section">
   <h2>Education</h2>
-  <article>
-    <p class="education-period">2026-2028</p>
+  <div class="edu">
+    <p class="edu-period">2026-2028</p>
     <h3>M.S. in Electrical and Computer Engineering</h3>
     <p>Computer Vision, Machine Learning, and Algorithms (CVMLA), Northeastern University (NEU)</p>
-  </article>
-  <article>
-    <p class="education-period">2022-2026</p>
+  </div>
+  <div class="edu">
+    <p class="edu-period">2022-2026</p>
     <h3>B.Eng. in Electrical and Electronic Engineering</h3>
     <p>University of Shanghai for Science and Technology (USST) and Liverpool John Moores University (LJMU)</p>
-  </article>
+  </div>
 </section>
 
-<section id="publications-reports" class="professional-section reports-section">
+<section id="projects" class="section">
+  <h2>Projects</h2>
+  <p class="section-note">Projects are grouped by stage: current research, preparation for robot learning research, and earlier engineering work from robotics competitions and coursework.</p>
+  <h3 class="group-label">Current Research</h3>
+  <article id="cerebel" class="pub">
+    <figure class="pub-media" data-label="Cerebel"><!-- <img loading="lazy" src="/images/projects/cerebel.png" alt="Cerebel system architecture"> --></figure>
+    <div class="pub-body">
+      <h3 class="pub-title">Cerebel <span class="status status-ongoing">Ongoing</span></h3>
+      <p>Cerebel explores hierarchical robot control inspired by the brain–cerebellum–spinal cord organization of mammalian motor control. It is the middle layer of a three-level system and turns language instructions and sensor feedback into robot actions.</p>
+      <ul class="architecture">
+        <li><strong>High level</strong> — task understanding, task decomposition, and non-physical interaction. This layer can be served by existing large models, and users can choose which model to use.</li>
+        <li><strong>Middle level: Cerebel</strong> — maps language instructions and sensor feedback to actions, covering both navigation and motion control.</li>
+        <li><strong>Low level</strong> — the robot's low-level controllers execute the resulting commands.</li>
+      </ul>
+      <p>Current focus: integrating Diffusion Policy as one of the action generators in the middle layer, and designing a general interface between the layers.</p>
+      <ul class="tech-tags">
+        <li>Hierarchical Control</li>
+        <li>Robot Learning</li>
+        <li>Language-Conditioned Policies</li>
+        <li>Diffusion Policy</li>
+      </ul>
+      <div class="pub-links">
+        <a href="https://github.com/AMwhisper/cerebel" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </article>
+  <h3 class="group-label">Research Preparation</h3>
+  <article id="diffusion-policy" class="pub">
+    <figure class="pub-media" data-label="Push-T"><img loading="lazy" src="/images/projects/pusht-rollout.gif" alt="Successful Push-T rollout of the reproduced Diffusion Policy"></figure>
+    <div class="pub-body">
+      <h3 class="pub-title">Diffusion Policy on Push-T <span class="status status-reproduction">Reproduction</span></h3>
+      <p>A from-scratch reproduction of Diffusion Policy (Chi et al., RSS 2023) on the Push-T task with state observations, written to understand the method end to end. This is a reproduction of published work, not a new method.</p>
+      <ul class="metrics">
+        <li><strong>Success rate:</strong> ~80% over 50 evaluation episodes after 20k training steps (state-based Push-T)</li>
+      </ul>
+      <ul class="tech-tags">
+        <li>Imitation Learning</li>
+        <li>Diffusion Models</li>
+        <li>PyTorch</li>
+        <li>Push-T</li>
+      </ul>
+      <div class="pub-links">
+        <a href="https://github.com/AMwhisper/mini_diffusion_policy" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://diffusion-policy.cs.columbia.edu/" target="_blank" rel="noopener">Original Paper</a>
+      </div>
+    </div>
+  </article>
+  <article id="fetch-rl" class="pub">
+    <figure class="pub-media" data-label="Fetch RL"><!-- <img loading="lazy" src="/images/projects/fetch-push.gif" alt="Fetch arm performing the Push task"> --></figure>
+    <div class="pub-body">
+      <h3 class="pub-title">Reinforcement Learning on Fetch Tasks <span class="status status-self-study">Self-study</span></h3>
+      <p>Self-study exercises training a simulated Fetch robotic arm on goal-conditioned manipulation tasks (FetchReach and FetchPush) with SAC and TQC combined with Hindsight Experience Replay.</p>
+      <ul class="tech-tags">
+        <li>Reinforcement Learning</li>
+        <li>SAC / TQC</li>
+        <li>HER</li>
+        <li>MuJoCo</li>
+        <li>Stable-Baselines3</li>
+      </ul>
+      <div class="pub-links">
+        <a href="https://github.com/AMwhisper/fetch_rl" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </article>
+  <h3 class="group-label">Early Engineering Projects</h3>
+  <article id="robomaster-autoaim" class="pub">
+    <figure class="pub-media" data-label="Auto-Aim"><!-- <img loading="lazy" src="/images/projects/autoaim.jpg" alt="RoboMaster auto-aiming system"> --></figure>
+    <div class="pub-body">
+      <h3 class="pub-title">RoboMaster Auto-Aiming System <span class="status status-completed">Completed</span></h3>
+      <p>A real-time auto-aiming system for RoboMaster robots running on NVIDIA Jetson Orin Nano. It detects armor plates with YOLOv8, estimates pose with PnP, predicts motion with a Kalman filter, and applies ballistic compensation to produce yaw and pitch commands. Developed with the university team for the RoboMaster University League (2024–2025).</p>
+      <ul class="tech-tags">
+        <li>Computer Vision</li>
+        <li>YOLOv8</li>
+        <li>Kalman Filter</li>
+        <li>TensorRT</li>
+        <li>NVIDIA Jetson</li>
+      </ul>
+      <div class="pub-links">
+        <a href="https://github.com/AMwhisper/Autoaim_2026" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://github.com/AMwhisper/autoaim_2025" target="_blank" rel="noopener">GitHub (2025 version)</a>
+      </div>
+    </div>
+  </article>
+  <article id="biped-robot" class="pub">
+    <figure class="pub-media" data-label="Wheel-Legged Biped"><!-- <img loading="lazy" src="/images/projects/biped-robot.jpg" alt="Wheel-legged biped robot"> --></figure>
+    <div class="pub-body">
+      <h3 class="pub-title">Wheel-Legged Biped Robot: Modeling and Control <span class="status status-completed">Completed</span></h3>
+      <p>Modeling, control design, and simulation of a biped serial-leg robot with wheel actuation, covering forward kinematics, virtual model control, an inverted-pendulum model with LQR balance control, and Simscape Multibody verification. The controller was implemented on an STM32-based RoboMaster development board.</p>
+      <ul class="tech-tags">
+        <li>LQR</li>
+        <li>Virtual Model Control</li>
+        <li>MATLAB / Simscape</li>
+        <li>STM32</li>
+        <li>C</li>
+      </ul>
+      <div class="pub-links">
+        <a href="https://github.com/AMwhisper/Biped_Serial_leg_Robot" target="_blank" rel="noopener">GitHub</a>
+        <a href="/files/Biped_Serial_Leg_Robot.pdf" target="_blank" rel="noopener">Report (PDF)</a>
+      </div>
+    </div>
+  </article>
+  <article id="comm-node" class="pub">
+    <figure class="pub-media" data-label="ROS2 ↔ STM32"><!-- <img loading="lazy" src="/images/projects/comm-node.png" alt="ROS2 to STM32 communication diagram"> --></figure>
+    <div class="pub-body">
+      <h3 class="pub-title">STM32–ROS2 Serial Communication Node <span class="status status-completed">Completed</span></h3>
+      <p>A ROS2 node that links the auto-aiming system to the robot's embedded controller. It subscribes to targeting data, packs it with a custom protocol, and sends it to an STM32 over USART.</p>
+      <ul class="tech-tags">
+        <li>ROS2</li>
+        <li>Serial Communication</li>
+        <li>STM32</li>
+        <li>Python</li>
+      </ul>
+      <div class="pub-links">
+        <a href="https://github.com/AMwhisper/comm_node" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </article>
+  <p class="more">More repositories are available on <a href="https://github.com/AMwhisper?tab=repositories" target="_blank" rel="noopener">GitHub</a>.</p>
+</section>
+
+<section id="publications-reports" class="section">
   <h2>Publications & Reports</h2>
-  <article>
-    <p class="report-period">Engineering Project Final Report · 2026</p>
-    <h3>Modeling and Control of a Biped Serial-Leg Robot with Wheel Actuation</h3>
-    <p>This report presents the modeling, control design, and simulation validation of a biped serial-leg robot with wheel actuation. The work includes forward kinematics, virtual model control, wheel-leg inverted pendulum modeling, LQR balance control, PID speed control, gain scheduling, and Simscape Multibody verification.</p>
-    <a href="/files/Biped_Serial_Leg_Robot.pdf" target="_blank" rel="noopener">Open Report PDF</a>
+  <article class="pub">
+    <figure class="pub-media" data-label="Report · PDF"></figure>
+    <div class="pub-body">
+      <h3 class="pub-title">Modeling and Control of a Biped Serial-Leg Robot with Wheel Actuation</h3>
+      <p class="pub-meta">Engineering Project Final Report · 2026</p>
+      <p>This report presents the modeling, control design, and simulation validation of a biped serial-leg robot with wheel actuation. The work includes forward kinematics, virtual model control, wheel-leg inverted pendulum modeling, LQR balance control, PID speed control, gain scheduling, and Simscape Multibody verification.</p>
+      <div class="pub-links">
+        <a href="/files/Biped_Serial_Leg_Robot.pdf" target="_blank" rel="noopener">Open Report PDF</a>
+      </div>
+    </div>
   </article>
 </section>
 
@@ -76,5 +195,3 @@ date: 2026-06-06 00:00:00
     <a href="/blog/">Open writing page</a>
   </article>
 </section> -->
-
-<link rel="stylesheet" href="/css/pages/home.css">

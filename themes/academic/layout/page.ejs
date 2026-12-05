@@ -1,0 +1,7 @@
+<% if (page.path === 'index.html') { %>
+<%- page.content %>
+<% } else { %>
+<nav class="back"><a href="<%- url_for('/') %>">&larr; <%= config.author %></a></nav>
+<h1 class="page-title"><%= page.title %></h1>
+<%- page.content %>
+<% } %>
