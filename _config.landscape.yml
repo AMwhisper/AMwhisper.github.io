@@ -1,7 +1,15 @@
+# Overrides for hexo-theme-landscape (deep-merged with the theme's own _config.yml).
+# Note: the theme's default "Home" and "Archives" menu entries are merged in as well;
+# "Archives" is hidden in source/css/site.css.
+
 menu:
   CV: /cv/
   Projects: /projects/
-  Publications & Reports: /publications/
+  Publications & Reports: /#publications-reports
 
 links:
   github: https://github.com/AMwhisper
+
+rss: false        # no feed generator installed; avoids a dead /atom.xml link
+sidebar: false    # removes Archives / Recent Posts widgets and widens the main column
+favicon: /favicon.svg

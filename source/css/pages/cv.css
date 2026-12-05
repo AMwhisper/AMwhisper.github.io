@@ -1,33 +1,28 @@
+/* CV page. Colors come from the tokens in /css/site.css; buttons are styled there too. */
+
 .profile-links {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.75rem;
-  margin: 1.25rem 0 2rem;
+  gap: 0.6rem;
+  margin: 1.25rem 0 1.5rem;
 }
 
-.profile-links a {
-  border: 1px solid #bcccdc;
-  border-radius: 4px;
-  color: #102a43;
-  font-weight: 700;
-  padding: 0.65rem 0.85rem;
-  text-decoration: none;
-}
-
-.profile-links .primary-link {
-  background: #102a43;
-  border-color: #102a43;
-  color: #fff;
-}
-
-.cv-preview {
-  border: 1px solid #d9e2ec;
-  border-radius: 4px;
+.article-entry .cv-preview {
+  background: #fff; /* PDF pages are white in both modes */
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  display: block;
   height: 820px;
   width: 100%;
 }
 
-.cv-note {
-  color: #52606d;
+.article-entry .cv-note {
+  color: var(--muted);
   font-size: 0.9rem;
+}
+
+@media (max-width: 640px) {
+  .article-entry .cv-preview {
+    height: 70vh;
+  }
 }

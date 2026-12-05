@@ -14,5 +14,4 @@ This page provides direct access to my CV PDF.
 
 <p class="cv-note">If the preview does not load, use the buttons above to open or download the PDF.</p>
 
-<link rel="stylesheet" href="/css/pages/common.css">
 <link rel="stylesheet" href="/css/pages/cv.css">
