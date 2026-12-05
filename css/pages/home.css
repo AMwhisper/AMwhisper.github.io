@@ -1,0 +1,208 @@
+/* Home page: academic profile layout. Colors come from the tokens in /css/site.css. */
+
+/* The page title ("Professional Profile") is only used for the browser tab. */
+.article-header {
+  display: none;
+}
+
+/* ---------- Hero ---------- */
+
+.professional-hero {
+  align-items: center;
+  border-bottom: 1px solid var(--border);
+  display: grid;
+  gap: 2.25rem;
+  grid-template-columns: 168px minmax(0, 1fr);
+  isolation: isolate;
+  padding: 2rem 0 2.25rem;
+  position: relative;
+}
+
+/* Faint dot grid behind the hero, fading out downward. */
+.professional-hero::before {
+  background-image: radial-gradient(var(--dot) 1.2px, transparent 1.2px);
+  background-size: 18px 18px;
+  content: "";
+  inset: -1rem -1.25rem 0;
+  -webkit-mask-image: linear-gradient(to bottom, #000 0%, transparent 90%);
+  mask-image: linear-gradient(to bottom, #000 0%, transparent 90%);
+  position: absolute;
+  z-index: -1;
+}
+
+.professional-hero .profile-photo-link {
+  border: 0;
+  display: block;
+  order: -1;
+  padding: 0;
+}
+
+.article-entry .profile-photo {
+  border: 3px solid var(--surface);
+  border-radius: 50%;
+  box-shadow: 0 0 0 1px var(--border), 0 12px 32px var(--shadow);
+  height: 168px;
+  margin: 0;
+  max-width: none;
+  object-fit: cover;
+  width: 168px;
+}
+
+.article-entry .professional-hero h1 {
+  color: var(--heading);
+  font-size: 2.6rem;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+  margin: 0 0 0.6rem;
+}
+
+.eyebrow {
+  color: var(--accent);
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  margin: 0 0 0.5rem;
+}
+
+.article-entry .summary {
+  color: var(--muted);
+  font-size: 1.12rem;
+  line-height: 1.6;
+  margin: 0;
+  max-width: 40rem;
+}
+
+.profile-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-top: 1.4rem;
+}
+
+/* ---------- Sections ---------- */
+
+.professional-section {
+  margin-top: 2.75rem;
+}
+
+.article-entry .professional-section p {
+  line-height: 1.75;
+  margin: 0 0 1rem;
+  max-width: 46rem;
+}
+
+.article-entry .professional-section a.inline-link {
+  color: var(--accent);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* Research interests */
+.article-entry .interest-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.article-entry .interest-list li {
+  background: var(--accent-soft);
+  border-radius: 999px;
+  color: var(--accent);
+  font-size: 0.9rem;
+  font-weight: 600;
+  list-style: none;
+  margin: 0;
+  padding: 0.35rem 0.9rem;
+}
+
+/* Education: compact timeline rows (period | degree + school) */
+.education-section article {
+  border-top: 1px solid var(--border);
+  column-gap: 1.5rem;
+  display: grid;
+  grid-template-columns: 7rem minmax(0, 1fr);
+  padding: 1rem 0;
+}
+
+.education-section article:first-of-type {
+  border-top: 0;
+  padding-top: 0.25rem;
+}
+
+.article-entry .education-period {
+  color: var(--muted);
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  grid-row: 1 / span 2;
+  margin: 0;
+  padding-top: 0.15rem;
+}
+
+.article-entry .education-section h3 {
+  color: var(--heading);
+  font-size: 1.05rem;
+  margin: 0 0 0.25rem;
+}
+
+.article-entry .education-section article p:last-child {
+  color: var(--muted);
+  margin: 0;
+}
+
+/* Publications & Reports */
+.reports-section article {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--accent);
+  border-radius: 10px;
+  padding: 1.25rem 1.4rem;
+}
+
+.article-entry .report-period {
+  color: var(--muted);
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+  margin: 0;
+}
+
+.article-entry .reports-section h3 {
+  color: var(--heading);
+  font-size: 1.1rem;
+  line-height: 1.35;
+  margin: 0.4rem 0 0.6rem;
+}
+
+.article-entry .reports-section article p:not(.report-period) {
+  margin-bottom: 1rem;
+}
+
+/* ---------- Mobile ---------- */
+
+@media (max-width: 640px) {
+  .professional-hero {
+    gap: 1.25rem;
+    grid-template-columns: 1fr;
+    padding-top: 1rem;
+  }
+
+  .article-entry .profile-photo {
+    height: 120px;
+    width: 120px;
+  }
+
+  .article-entry .professional-hero h1 {
+    font-size: 2rem;
+  }
+
+  .education-section article {
+    grid-template-columns: 1fr;
+  }
+
+  .article-entry .education-period {
+    grid-row: auto;
+    margin-bottom: 0.25rem;
+  }
+}
