@@ -1,176 +1,208 @@
-.professional-section article {
-  border-radius: 4px;
-  box-shadow: 0 8px 24px rgba(31, 41, 51, 0.08);
+/* Home page: academic profile layout. Colors come from the tokens in /css/site.css. */
+
+/* The page title ("Professional Profile") is only used for the browser tab. */
+.article-header {
+  display: none;
 }
+
+/* ---------- Hero ---------- */
 
 .professional-hero {
   align-items: center;
-  border-bottom: 1px solid #d9e2ec;
+  border-bottom: 1px solid var(--border);
   display: grid;
-  gap: 2rem;
-  grid-template-columns: minmax(0, 1fr) 180px;
-  padding: 0.5rem 0 2rem;
+  gap: 2.25rem;
+  grid-template-columns: 168px minmax(0, 1fr);
+  isolation: isolate;
+  padding: 2rem 0 2.25rem;
+  position: relative;
 }
 
-.eyebrow {
-  color: #52606d;
-  font-size: 0.85rem;
-  font-weight: 700;
-  letter-spacing: 0.08em;
-  margin-bottom: 0.75rem;
-  text-transform: uppercase;
-}
-
-.professional-hero h1 {
-  color: #102a43;
-  font-size: 2.4rem;
-  margin: 0 0 0.75rem;
-}
-
-.summary {
-  color: #334e68;
-  font-size: 1.1rem;
-  line-height: 1.7;
-  max-width: 720px;
+/* Faint dot grid behind the hero, fading out downward. */
+.professional-hero::before {
+  background-image: radial-gradient(var(--dot) 1.2px, transparent 1.2px);
+  background-size: 18px 18px;
+  content: "";
+  inset: -1rem -1.25rem 0;
+  -webkit-mask-image: linear-gradient(to bottom, #000 0%, transparent 90%);
+  mask-image: linear-gradient(to bottom, #000 0%, transparent 90%);
+  position: absolute;
+  z-index: -1;
 }
 
 .professional-hero .profile-photo-link {
   border: 0;
   display: block;
+  order: -1;
   padding: 0;
 }
 
 .article-entry .profile-photo {
+  border: 3px solid var(--surface);
+  border-radius: 50%;
+  box-shadow: 0 0 0 1px var(--border), 0 12px 32px var(--shadow);
+  height: 168px;
   margin: 0;
   max-width: none;
-  border: 4px solid #fff;
-  border-radius: 50%;
-  box-shadow: 0 8px 24px rgba(31, 41, 51, 0.18);
-  height: 180px;
   object-fit: cover;
-  width: 180px;
+  width: 168px;
+}
+
+.article-entry .professional-hero h1 {
+  color: var(--heading);
+  font-size: 2.6rem;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+  margin: 0 0 0.6rem;
+}
+
+.eyebrow {
+  color: var(--accent);
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  margin: 0 0 0.5rem;
+}
+
+.article-entry .summary {
+  color: var(--muted);
+  font-size: 1.12rem;
+  line-height: 1.6;
+  margin: 0;
+  max-width: 40rem;
 }
 
 .profile-actions {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.75rem;
-  margin-top: 1.5rem;
+  gap: 0.6rem;
+  margin-top: 1.4rem;
 }
 
-.profile-actions a,
-.professional-section a {
-  border: 1px solid #bcccdc;
-  border-radius: 4px;
-  color: #102a43;
-  display: inline-block;
-  font-weight: 700;
-  padding: 0.7rem 0.95rem;
-  text-decoration: none;
+/* ---------- Sections ---------- */
+
+.professional-section {
+  margin-top: 2.75rem;
 }
 
-.professional-section a.inline-link {
-  border: 0;
-  border-bottom: 1px solid #829ab1;
-  border-radius: 0;
-  display: inline;
-  padding: 0;
+.article-entry .professional-section p {
+  line-height: 1.75;
+  margin: 0 0 1rem;
+  max-width: 46rem;
 }
 
+.article-entry .professional-section a.inline-link {
+  color: var(--accent);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* Research interests */
 .article-entry .interest-list {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.6rem;
+  gap: 0.5rem;
   list-style: none;
-  margin: 1rem 0 0;
+  margin: 0;
   padding: 0;
 }
 
-.interest-list li {
+.article-entry .interest-list li {
+  background: var(--accent-soft);
+  border-radius: 999px;
+  color: var(--accent);
+  font-size: 0.9rem;
+  font-weight: 600;
   list-style: none;
   margin: 0;
-  background: #fff;
-  border: 1px solid #d9e2ec;
-  border-radius: 4px;
-  color: #243b53;
-  font-weight: 700;
-  padding: 0.5rem 0.8rem;
+  padding: 0.35rem 0.9rem;
 }
 
-.profile-actions a:first-child {
-  background: #102a43;
-  border-color: #102a43;
-  color: #fff;
-}
-
-.professional-section {
-  margin-top: 2rem;
-}
-
-.professional-section h2 {
-  color: #102a43;
-}
-
+/* Education: compact timeline rows (period | degree + school) */
 .education-section article {
-  margin-top: 1rem;
-}
-
-.reports-section article {
-  margin-top: 1rem;
-}
-
-.education-section h3 {
-  color: #102a43;
-  margin: 0.25rem 0 0.5rem;
-}
-
-.reports-section h3 {
-  color: #102a43;
-  margin: 0.25rem 0 0.75rem;
-}
-
-.education-period {
-  color: #52606d;
-  font-size: 0.9rem;
-  font-weight: 700;
-  margin: 0;
-}
-
-.report-period {
-  color: #52606d;
-  font-size: 0.9rem;
-  font-weight: 700;
-  margin: 0;
-}
-
-.profile-grid {
+  border-top: 1px solid var(--border);
+  column-gap: 1.5rem;
   display: grid;
-  gap: 1rem;
-  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  grid-template-columns: 7rem minmax(0, 1fr);
+  padding: 1rem 0;
 }
 
-.professional-section article {
-  background: #fff;
-  border: 1px solid #d9e2ec;
-  padding: 1.25rem;
+.education-section article:first-of-type {
+  border-top: 0;
+  padding-top: 0.25rem;
 }
 
-.professional-section article h3 {
-  color: #102a43;
-  margin-top: 0;
+.article-entry .education-period {
+  color: var(--muted);
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  grid-row: 1 / span 2;
+  margin: 0;
+  padding-top: 0.15rem;
 }
+
+.article-entry .education-section h3 {
+  color: var(--heading);
+  font-size: 1.05rem;
+  margin: 0 0 0.25rem;
+}
+
+.article-entry .education-section article p:last-child {
+  color: var(--muted);
+  margin: 0;
+}
+
+/* Publications & Reports */
+.reports-section article {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--accent);
+  border-radius: 10px;
+  padding: 1.25rem 1.4rem;
+}
+
+.article-entry .report-period {
+  color: var(--muted);
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+  margin: 0;
+}
+
+.article-entry .reports-section h3 {
+  color: var(--heading);
+  font-size: 1.1rem;
+  line-height: 1.35;
+  margin: 0.4rem 0 0.6rem;
+}
+
+.article-entry .reports-section article p:not(.report-period) {
+  margin-bottom: 1rem;
+}
+
+/* ---------- Mobile ---------- */
 
 @media (max-width: 640px) {
   .professional-hero {
+    gap: 1.25rem;
     grid-template-columns: 1fr;
-  }
-
-  .professional-hero .profile-photo-link {
-    order: -1;
+    padding-top: 1rem;
   }
 
   .article-entry .profile-photo {
-    height: 140px;
-    width: 140px;
+    height: 120px;
+    width: 120px;
+  }
+
+  .article-entry .professional-hero h1 {
+    font-size: 2rem;
+  }
+
+  .education-section article {
+    grid-template-columns: 1fr;
+  }
+
+  .article-entry .education-period {
+    grid-row: auto;
+    margin-bottom: 0.25rem;
   }
 }

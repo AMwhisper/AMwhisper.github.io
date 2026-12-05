@@ -77,5 +77,4 @@ date: 2026-06-06 00:00:00
   </article>
 </section> -->
 
-<link rel="stylesheet" href="/css/pages/common.css">
 <link rel="stylesheet" href="/css/pages/home.css">

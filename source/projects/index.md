@@ -8,7 +8,7 @@ date: 2026-06-06 00:00:00
 <section class="project-group">
   <h2>Current Research</h2>
   <article id="cerebel" class="project-card project-card-featured">
-    <figure class="project-media"><!-- <a href="/images/projects/cerebel.png"><img src="/images/projects/cerebel.png" alt="Cerebel system architecture"></a> --></figure>
+    <figure class="project-media"><!-- <a href="/images/projects/cerebel.png" data-fancybox="projects"><img loading="lazy" src="/images/projects/cerebel.png" alt="Cerebel system architecture"></a> --></figure>
     <div class="project-body">
       <div class="project-header">
         <h3>Cerebel</h3>
@@ -38,7 +38,7 @@ date: 2026-06-06 00:00:00
   <h2>Research Preparation</h2>
   <div class="projects-grid">
     <article id="diffusion-policy" class="project-card">
-      <figure class="project-media"><!-- <a href="/images/projects/pusht-rollout.gif"><img src="/images/projects/pusht-rollout.gif" alt="Push-T rollout of the reproduced Diffusion Policy"></a> --></figure>
+      <figure class="project-media"><!-- <a href="/images/projects/pusht-rollout.gif" data-fancybox="projects"><img loading="lazy" src="/images/projects/pusht-rollout.gif" alt="Push-T rollout of the reproduced Diffusion Policy"></a> --></figure>
       <div class="project-body">
         <div class="project-header">
           <h3>Diffusion Policy on Push-T</h3>
@@ -59,7 +59,7 @@ date: 2026-06-06 00:00:00
       </div>
     </article>
     <article id="fetch-rl" class="project-card">
-      <figure class="project-media"><!-- <a href="/images/projects/fetch-push.gif"><img src="/images/projects/fetch-push.gif" alt="Fetch arm performing the Push task"></a> --></figure>
+      <figure class="project-media"><!-- <a href="/images/projects/fetch-push.gif" data-fancybox="projects"><img loading="lazy" src="/images/projects/fetch-push.gif" alt="Fetch arm performing the Push task"></a> --></figure>
       <div class="project-body">
         <div class="project-header">
           <h3>Reinforcement Learning on Fetch Tasks</h3>
@@ -85,7 +85,7 @@ date: 2026-06-06 00:00:00
   <h2>Early Engineering Projects</h2>
   <div class="projects-grid">
     <article id="robomaster-autoaim" class="project-card">
-      <figure class="project-media"><!-- <a href="/images/projects/autoaim.jpg"><img src="/images/projects/autoaim.jpg" alt="RoboMaster auto-aiming system"></a> --></figure>
+      <figure class="project-media"><!-- <a href="/images/projects/autoaim.jpg" data-fancybox="projects"><img loading="lazy" src="/images/projects/autoaim.jpg" alt="RoboMaster auto-aiming system"></a> --></figure>
       <div class="project-body">
         <div class="project-header">
           <h3>RoboMaster Auto-Aiming System</h3>
@@ -106,7 +106,7 @@ date: 2026-06-06 00:00:00
       </div>
     </article>
     <article id="biped-robot" class="project-card">
-      <figure class="project-media"><!-- <a href="/images/projects/biped-robot.jpg"><img src="/images/projects/biped-robot.jpg" alt="Wheel-legged biped robot"></a> --></figure>
+      <figure class="project-media"><!-- <a href="/images/projects/biped-robot.jpg" data-fancybox="projects"><img loading="lazy" src="/images/projects/biped-robot.jpg" alt="Wheel-legged biped robot"></a> --></figure>
       <div class="project-body">
         <div class="project-header">
           <h3>Wheel-Legged Biped Robot: Modeling and Control</h3>
@@ -127,7 +127,7 @@ date: 2026-06-06 00:00:00
       </div>
     </article>
     <article id="comm-node" class="project-card">
-      <figure class="project-media"><!-- <a href="/images/projects/comm-node.png"><img src="/images/projects/comm-node.png" alt="ROS2 to STM32 communication diagram"></a> --></figure>
+      <figure class="project-media"><!-- <a href="/images/projects/comm-node.png" data-fancybox="projects"><img loading="lazy" src="/images/projects/comm-node.png" alt="ROS2 to STM32 communication diagram"></a> --></figure>
       <div class="project-body">
         <div class="project-header">
           <h3>STM32–ROS2 Serial Communication Node</h3>
@@ -150,5 +150,4 @@ date: 2026-06-06 00:00:00
 
 <p class="projects-more">More repositories are available on <a href="https://github.com/AMwhisper?tab=repositories" target="_blank" rel="noopener">GitHub</a>.</p>
 
-<link rel="stylesheet" href="/css/pages/common.css">
 <link rel="stylesheet" href="/css/pages/projects.css">
