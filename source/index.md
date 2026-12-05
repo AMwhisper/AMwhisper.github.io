@@ -7,7 +7,7 @@ date: 2026-06-06 00:00:00
   <div class="hero-copy">
     <!-- <p class="eyebrow">Professional Portfolio</p> -->
     <h1>Jingqi Mei</h1>
-    <p class="summary">A focused portfolio for reviewing my CV, technical work, and public GitHub projects.</p>
+    <p class="summary">M.S. student in Electrical and Computer Engineering at Northeastern University, working on robot learning and hierarchical robot control.</p>
     <div class="profile-actions">
       <a href="/cv/">View CV</a>
       <a href="/projects/">Review Projects</a>
@@ -15,18 +15,24 @@ date: 2026-06-06 00:00:00
       <a href="https://github.com/AMwhisper" target="_blank" rel="noopener">GitHub Profile</a>
     </div>
   </div>
-  <img class="profile-photo" src="https://s3.bmp.ovh/2026/06/06/558vKLIq.jpg" alt="Portrait of Jingqi Mei">
+  <a class="profile-photo-link" href="/images/profile.jpg" data-fancybox="gallery" data-caption="Jingqi Mei"><img class="profile-photo" src="/images/profile.jpg" alt="Portrait of Jingqi Mei"></a>
 </section>
 
 <section class="professional-section">
-  <h2>Hello there!</h2>
-  <p>I am an incoming M.S. student in Electrical and Computer Engineering with a concentration in Computer Vision, Machine Learning, and Algorithms.
+  <h2>About</h2>
+  <p>I am an M.S. student in Electrical and Computer Engineering at Northeastern University, concentrating in Computer Vision, Machine Learning, and Algorithms (CVMLA). I started the program in September 2026.</p>
+  <p>My current work centers on robot learning. I am building <a class="inline-link" href="/projects/#cerebel">Cerebel</a>, the middle layer of a hierarchical robot control system inspired by the brain–cerebellum–spinal cord organization of mammalian motor control. I plan to apply to Ph.D. programs in robotics.</p>
+  <p>Before graduate school, I worked on embedded and perception systems for robotics competitions, including a real-time auto-aiming system, a wheel-legged biped robot, and ROS2–STM32 communication. My toolkit includes Python, C, PyTorch, ROS2, OpenCV, CUDA, Linux, NVIDIA Jetson, and STM32.</p>
+</section>
 
-My work focuses on robotic perception, machine learning, and embedded AI. I have developed projects involving ROS2-based robotic systems, computer vision pipelines, object detection and tracking, autonomous targeting, sensor integration, and real-time deployment on edge devices.
-
-My technical toolkit includes Python, C, ROS2, OpenCV, PyTorch, CUDA, Linux, and embedded platforms such as NVIDIA Jetson and STM32. I enjoy transforming algorithms into deployable systems and solving practical engineering challenges at the intersection of software, hardware, and artificial intelligence.
-
-</p>
+<section class="professional-section interests-section">
+  <h2>Research Interests</h2>
+  <ul class="interest-list">
+    <li>Robot learning</li>
+    <li>Reinforcement learning</li>
+    <li>Imitation learning</li>
+    <li>Bio-inspired hierarchical robot control</li>
+  </ul>
 </section>
 
 <section class="professional-section education-section">
@@ -125,7 +131,15 @@ body {
   max-width: 720px;
 }
 
-.profile-photo {
+.professional-hero .profile-photo-link {
+  border: 0;
+  display: block;
+  padding: 0;
+}
+
+.article-entry .profile-photo {
+  margin: 0;
+  max-width: none;
   border: 4px solid #fff;
   border-radius: 50%;
   box-shadow: 0 8px 24px rgba(31, 41, 51, 0.18);
@@ -150,6 +164,34 @@ body {
   font-weight: 700;
   padding: 0.7rem 0.95rem;
   text-decoration: none;
+}
+
+.professional-section a.inline-link {
+  border: 0;
+  border-bottom: 1px solid #829ab1;
+  border-radius: 0;
+  display: inline;
+  padding: 0;
+}
+
+.article-entry .interest-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  list-style: none;
+  margin: 1rem 0 0;
+  padding: 0;
+}
+
+.interest-list li {
+  list-style: none;
+  margin: 0;
+  background: #fff;
+  border: 1px solid #d9e2ec;
+  border-radius: 4px;
+  color: #243b53;
+  font-weight: 700;
+  padding: 0.5rem 0.8rem;
 }
 
 .profile-actions a:first-child {
@@ -220,9 +262,12 @@ body {
     grid-template-columns: 1fr;
   }
 
-  .profile-photo {
-    height: 140px;
+  .professional-hero .profile-photo-link {
     order: -1;
+  }
+
+  .article-entry .profile-photo {
+    height: 140px;
     width: 140px;
   }
 }
