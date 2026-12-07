@@ -122,7 +122,6 @@ date: 2026-06-06 00:00:00
       </ul>
       <div class="pub-links">
         <a href="https://github.com/AMwhisper/Autoaim_2026" target="_blank" rel="noopener">GitHub</a>
-        <a href="https://github.com/AMwhisper/autoaim_2025" target="_blank" rel="noopener">GitHub (2025 version)</a>
       </div>
     </div>
   </article>
