@@ -48,7 +48,7 @@ date: 2026-06-06 00:00:00
   <p class="section-note">Projects are grouped by stage: current research, preparation for robot learning research, and earlier engineering work from robotics competitions and coursework.</p>
   <h3 class="group-label">Current Research</h3>
   <article id="cerebel" class="pub">
-    <figure class="pub-media" data-label="Cerebel"><!-- <img loading="lazy" src="/images/projects/cerebel.png" alt="Cerebel system architecture"> --></figure>
+    <figure class="pub-media" data-label="Cerebel"><a href="/images/projects/cerebel.png" target="_blank" rel="noopener" title="Open full-size diagram"><img loading="lazy" src="/images/projects/cerebel.png" alt="Cerebel system architecture: upper layer (multimodal foundation model), middle layer Cerebel (action generator, forward model, selection and correction), lower layer (robot-specific safety)"></a></figure>
     <div class="pub-body">
       <h3 class="pub-title">Cerebel <span class="status status-ongoing">Ongoing</span></h3>
       <p>Cerebel explores hierarchical robot control inspired by the brain–cerebellum–spinal cord organization of mammalian motor control. It is the middle layer of a three-level system and turns language instructions and sensor feedback into robot actions.</p>
