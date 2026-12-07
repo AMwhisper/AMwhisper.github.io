@@ -91,7 +91,7 @@ date: 2026-06-06 00:00:00
     </div>
   </article>
   <article id="fetch-rl" class="pub">
-    <figure class="pub-media" data-label="Fetch RL"><!-- <img loading="lazy" src="/images/projects/fetch-push.gif" alt="Fetch arm performing the Push task"> --></figure>
+    <figure class="pub-media" data-label="Fetch RL"><img loading="lazy" src="/images/projects/fetch-push.gif" alt="Fetch arm performing the Push task"></figure>
     <div class="pub-body">
       <h3 class="pub-title">Reinforcement Learning on Fetch Tasks <span class="status status-self-study">Self-study</span></h3>
       <p>Self-study exercises training a simulated Fetch robotic arm on goal-conditioned manipulation tasks (FetchReach and FetchPush) with SAC and TQC combined with Hindsight Experience Replay.</p>
