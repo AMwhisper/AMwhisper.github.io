@@ -51,11 +51,11 @@ date: 2026-06-06 00:00:00
     <figure class="pub-media" data-label="Cerebel"><a href="/images/projects/cerebel.png" target="_blank" rel="noopener" title="Open full-size diagram"><img loading="lazy" src="/images/projects/cerebel.png" alt="Cerebel system architecture: upper layer (multimodal foundation model), middle layer Cerebel (action generator, forward model, selection and correction), lower layer (robot-specific safety)"></a></figure>
     <div class="pub-body">
       <h3 class="pub-title">Cerebel <span class="status status-ongoing">Ongoing</span></h3>
-      <p>Cerebel explores hierarchical robot control inspired by the brain–cerebellum–spinal cord organization of mammalian motor control. It is the middle layer of a three-level system and turns language instructions and sensor feedback into robot actions.</p>
+      <p>Cerebel explores hierarchical robot control inspired by the mammalian motor system, where the cortex plans, the cerebellum and basal ganglia coordinate and select movements, and the spinal cord provides reflexes and protection. It is the middle layer of a three-level system in which each layer runs at its own rate and owns its own job.</p>
       <ul class="architecture">
-        <li><strong>High level</strong> — task understanding, task decomposition, and non-physical interaction. This layer can be served by existing large models, and users can choose which model to use.</li>
-        <li><strong>Middle level: Cerebel</strong> — maps language instructions and sensor feedback to actions, covering both navigation and motion control.</li>
-        <li><strong>Low level</strong> — the robot's low-level controllers execute the resulting commands.</li>
+        <li><strong>Upper layer</strong> — a multimodal foundation model that understands instructions, decomposes tasks, and interacts with people. It is swappable by design, so users can choose which model to use.</li>
+        <li><strong>Middle layer: Cerebel</strong> — turns tasks and live sensing into motion, covering both navigation and motion control. An action generator proposes candidate actions, a forward model predicts their effect on the robot and its surroundings, and a selection stage commits to one option and corrects it as errors appear.</li>
+        <li><strong>Lower layer</strong> — robot-specific safety that runs on the robot itself: hard limits, fast reflexes, and a map of what the hardware can do. Nothing above can switch it off.</li>
       </ul>
       <p>Current focus: integrating Diffusion Policy as one of the action generators in the middle layer, and designing a general interface between the layers.</p>
       <ul class="tech-tags">
