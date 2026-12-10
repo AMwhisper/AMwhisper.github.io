@@ -6,3 +6,6 @@ node_modules/
 public/
 .deploy*/
 _multiconfig.yml
+# Raw iPhone photos (Live Photo bundles, HEIC) may contain location data; convert before adding
+*.[pP][vV][tT]
+*.[hH][eE][iI][cC]
