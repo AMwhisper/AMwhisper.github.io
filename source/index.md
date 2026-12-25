@@ -7,10 +7,11 @@ date: 2026-06-06 00:00:00
   <div class="header-text">
     <h1 class="name">Jingqi Mei</h1>
     <p class="tagline">M.S. student in Electrical and Computer Engineering at Northeastern University, working on robot learning and hierarchical robot control.</p>
+    <p class="contact"><a href="mailto:mei.jing@northeastern.edu">mei.jing@northeastern.edu</a></p>
     <div class="bio">
       <p>I am an M.S. student in Electrical and Computer Engineering at Northeastern University, concentrating in Computer Vision, Machine Learning, and Algorithms (CVMLA). I started the program in September 2026.</p>
       <p>My current work centers on robot learning. I am building <a href="#cerebel">Cerebel</a>, the middle layer of a hierarchical robot control system inspired by the brain–cerebellum–spinal cord organization of mammalian motor control. I plan to apply to Ph.D. programs in robotics.</p>
-      <p>Before graduate school, I worked on embedded and perception systems for robotics competitions, including a real-time auto-aiming system, a wheel-legged biped robot, and ROS2–STM32 communication. My toolkit includes Python, C, PyTorch, ROS2, OpenCV, CUDA, Linux, NVIDIA Jetson, and STM32.</p>
+      <p>Before graduate school, I worked on embedded and perception systems for robotics competitions, including a real-time auto-aiming system and ROS2–STM32 communication. For my final-year project, I modeled a wheel-legged biped robot and designed its controller in simulation. My toolkit includes Python, C, PyTorch, ROS2, OpenCV, CUDA, Linux, NVIDIA Jetson, and STM32.</p>
     </div>
     <nav class="links">
       <a class="primary-link" href="/cv/">CV</a><a href="#projects">Projects</a><a href="#publications-reports">Reports</a><a href="https://github.com/AMwhisper" target="_blank" rel="noopener">GitHub</a>
@@ -38,8 +39,8 @@ date: 2026-06-06 00:00:00
   </div>
   <div class="edu">
     <p class="edu-period">2022-2026</p>
-    <h3>B.Eng. in Electrical and Electronic Engineering</h3>
-    <p>University of Shanghai for Science and Technology (USST) and Liverpool John Moores University (LJMU)</p>
+    <h3>B.Eng. (Hons) in Electrical and Electronic Engineering, First Class Honours</h3>
+    <p>Liverpool John Moores University (LJMU); dual degree from University of Shanghai for Science and Technology (USST)</p>
   </div>
 </section>
 
@@ -117,11 +118,10 @@ date: 2026-06-06 00:00:00
     <figure class="pub-media" data-label="Auto-Aim"><!-- <img loading="lazy" src="/images/projects/autoaim.jpg" alt="RoboMaster auto-aiming system"> --></figure>
     <div class="pub-body">
       <h4 class="pub-title">RoboMaster Auto-Aiming System <span class="status status-completed">Completed</span></h4>
-      <p>A real-time auto-aiming system for RoboMaster robots running on NVIDIA Jetson Orin Nano. It detects armor plates with YOLOv8, estimates pose with PnP, predicts motion with a Kalman filter, and applies ballistic compensation to produce yaw and pitch commands. Developed with the university team for the RoboMaster University League (2024–2025).</p>
+      <p>A real-time auto-aiming system for RoboMaster robots running on NVIDIA Jetson Orin Nano. It detects armor plates with YOLOv8, estimates pose with PnP, and applies ballistic compensation to produce yaw and pitch commands. Developed for the university team’s 2026 RoboMaster University League season.</p>
       <ul class="tech-tags">
         <li>Computer Vision</li>
         <li>YOLOv8</li>
-        <li>Kalman Filter</li>
         <li>TensorRT</li>
         <li>NVIDIA Jetson</li>
       </ul>
@@ -134,13 +134,11 @@ date: 2026-06-06 00:00:00
     <figure class="pub-media" data-label="Wheel-Legged Biped"><!-- <img loading="lazy" src="/images/projects/biped-robot.jpg" alt="Wheel-legged biped robot"> --></figure>
     <div class="pub-body">
       <h4 class="pub-title">Wheel-Legged Biped Robot: Modeling and Control <span class="status status-completed">Completed</span></h4>
-      <p>Modeling, control design, and simulation of a biped serial-leg robot with wheel actuation, covering forward kinematics, virtual model control, an inverted-pendulum model with LQR balance control, and Simscape Multibody verification. The controller was implemented on an STM32-based RoboMaster development board.</p>
+      <p>Modeling, control design, and simulation of a biped serial-leg robot with wheel actuation, covering forward kinematics, virtual model control, and an inverted-pendulum model with LQR balance control. Verified in Simscape Multibody simulation.</p>
       <ul class="tech-tags">
         <li>LQR</li>
         <li>Virtual Model Control</li>
         <li>MATLAB / Simscape</li>
-        <li>STM32</li>
-        <li>C</li>
       </ul>
       <div class="pub-links">
         <a href="https://github.com/AMwhisper/Biped_Serial_leg_Robot" target="_blank" rel="noopener">GitHub</a>

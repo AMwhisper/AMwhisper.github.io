@@ -296,8 +296,14 @@ p a:hover {
   margin-top: var(--space-1);
 }
 
+.contact a {
+  align-items: center;
+  display: inline-flex;
+  min-height: var(--control-h-s);
+}
+
 .bio {
-  margin-top: var(--space-5);
+  margin-top: var(--space-4);
 }
 
 .bio p + p {
