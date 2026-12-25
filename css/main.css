@@ -136,6 +136,24 @@ html {
   text-size-adjust: 100%;
 }
 
+/* In-page links (Projects, Reports, Cerebel) glide to their target instead of jumping.
+   Wheel or touch stops the glide (script in layout.ejs). Reduced motion: fade, end of file. */
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+/* Going to another page of the site (CV, posts) cross-fades. A fade involves no movement, so it
+   stays on under reduced motion. Browsers without support simply switch pages. */
+@view-transition {
+  navigation: auto;
+}
+
+::view-transition-group(root) {
+  animation-duration: 300ms;
+}
+
 body {
   -moz-osx-font-smoothing: grayscale;
   -webkit-font-smoothing: antialiased;
@@ -705,4 +723,13 @@ p a:hover {
   *::after {
     transition-property: opacity, background-color, border-color, box-shadow !important;
   }
+
+  /* In-page links still jump, but the target fades in so the change is not abrupt. */
+  :target {
+    animation: fade-in 300ms var(--ease);
+  }
+}
+
+@keyframes fade-in {
+  from { opacity: 0; }
 }

@@ -44,5 +44,23 @@
 
     <footer class="footer">&copy; 2026 Jingqi Mei</footer>
   </main>
+  <script>
+    // Chrome finishes a smooth in-page scroll even if the visitor scrolls meanwhile. Stop it on the
+    // first wheel or touch, so they are never locked out. (Smooth scrolling itself is CSS.)
+    (function () {
+      var gliding = false;
+      function handOver() {
+        if (!gliding) return;
+        gliding = false;
+        window.scrollTo({ top: window.scrollY, behavior: 'instant' });
+      }
+      document.addEventListener('click', function (e) {
+        if (e.target.closest('a[href^="#"]')) gliding = true;
+      });
+      document.addEventListener('scrollend', function () { gliding = false; });
+      window.addEventListener('wheel', handOver, { passive: true });
+      window.addEventListener('touchstart', handOver, { passive: true });
+    }());
+  </script>
 </body>
 </html>
