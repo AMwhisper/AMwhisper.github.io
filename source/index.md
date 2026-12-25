@@ -57,7 +57,12 @@ date: 2026-06-06 00:00:00
         <li><strong>Middle layer: Cerebel</strong> — turns tasks and live sensing into motion, covering both navigation and motion control. An action generator proposes candidate actions, a forward model predicts their effect on the robot and its surroundings, and a selection stage commits to one option and corrects it as errors appear.</li>
         <li><strong>Lower layer</strong> — robot-specific safety that runs on the robot itself: hard limits, fast reflexes, and a map of what the hardware can do. Nothing above can switch it off.</li>
       </ul>
-      <p>Current focus: integrating Diffusion Policy as one of the action generators in the middle layer, and designing a general interface between the layers.</p>
+      <h5 class="pub-label">Progress, December 2026</h5>
+      <ul class="progress">
+        <li><strong>What works, in simulation:</strong> the upper and middle layers connect through fixed interfaces, and a language-conditioned diffusion policy serves as the first action generator. In the layouts it was trained on, it averages 86% success over 11 instructions (LIBERO-Goal, ground-truth object poses, 1,100 episodes). With GPT as the upper layer, three two-step tasks succeeded in 50, 49 and 25 of 50 episodes.</li>
+        <li><strong>Open problem:</strong> moving the target object 5 cm, beyond the range seen in training, cuts success on three pick-and-place instructions from 82% to 24%; further tests indicate that the policy relies mainly on remembered positions. Adding generated demonstrations helped only in part (18 models, 102,294 episodes).</li>
+        <li><strong>Next:</strong> the forward model and the selection stage, both still designs, starting with a middle layer that can judge whether its own actions succeeded.</li>
+      </ul>
       <ul class="tech-tags">
         <li>Hierarchical Control</li>
         <li>Robot Learning</li>

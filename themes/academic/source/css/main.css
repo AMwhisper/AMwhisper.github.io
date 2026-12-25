@@ -163,7 +163,7 @@ body {
   margin: 0;
 }
 
-h1, h2, h3, h4, p, ul, figure {
+h1, h2, h3, h4, h5, p, ul, figure {
   margin: 0;
 }
 
@@ -488,10 +488,6 @@ p a:hover {
   padding: 0 var(--space-4) 0 var(--space-8);
 }
 
-.architecture + p {
-  margin-top: var(--space-4);
-}
-
 .architecture li {
   padding: var(--space-3) 0;
   position: relative;
@@ -517,7 +513,8 @@ p a:hover {
 .architecture li:nth-child(3) { --layer: var(--layer-lower); }
 
 .architecture strong,
-.metrics strong {
+.metrics strong,
+.progress strong {
   font-weight: 600;
 }
 
@@ -528,6 +525,23 @@ p a:hover {
 
 .metrics:empty {
   display: none;
+}
+
+/* Progress notes: small heading, then labelled items at the size of the architecture list */
+.pub-label {
+  color: var(--label-2);
+  font: var(--type-footnote-em);
+  margin-top: var(--space-5);
+}
+
+.progress {
+  font: var(--type-subhead);
+  font-variant-numeric: tabular-nums;
+  margin-top: var(--space-1);
+}
+
+.progress li + li {
+  margin-top: var(--space-2);
 }
 
 .tech-tags {
