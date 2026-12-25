@@ -13,10 +13,10 @@ date: 2026-06-06 00:00:00
       <p>Before graduate school, I worked on embedded and perception systems for robotics competitions, including a real-time auto-aiming system, a wheel-legged biped robot, and ROS2–STM32 communication. My toolkit includes Python, C, PyTorch, ROS2, OpenCV, CUDA, Linux, NVIDIA Jetson, and STM32.</p>
     </div>
     <nav class="links">
-      <a href="/cv/">CV</a><span class="sep">/</span><a href="#projects">Projects</a><span class="sep">/</span><a href="#publications-reports">Reports</a><span class="sep">/</span><a href="https://github.com/AMwhisper" target="_blank" rel="noopener">GitHub</a>
+      <a class="primary-link" href="/cv/">CV</a><a href="#projects">Projects</a><a href="#publications-reports">Reports</a><a href="https://github.com/AMwhisper" target="_blank" rel="noopener">GitHub</a>
     </nav>
   </div>
-  <a class="avatar" href="/images/profile.jpg"><img src="/images/profile.jpg" alt="Portrait of Jingqi Mei"></a>
+  <a class="avatar" href="/images/profile.jpg"><img src="/images/profile.jpg" width="600" height="600" alt="Portrait of Jingqi Mei"></a>
 </header>
 
 <section class="section">
@@ -48,9 +48,9 @@ date: 2026-06-06 00:00:00
   <p class="section-note">Projects are grouped by stage: current research, preparation for robot learning research, and earlier engineering work from robotics competitions and coursework.</p>
   <h3 class="group-label">Current Research</h3>
   <article id="cerebel" class="pub">
-    <figure class="pub-media" data-label="Cerebel"><a href="/images/projects/cerebel.png" target="_blank" rel="noopener" title="Open full-size diagram"><img loading="lazy" src="/images/projects/cerebel.png" alt="Cerebel system architecture: upper layer (multimodal foundation model), middle layer Cerebel (action generator, forward model, selection and correction), lower layer (robot-specific safety)"></a></figure>
+    <figure class="pub-media" data-label="Cerebel"><a href="/images/projects/cerebel.png" target="_blank" rel="noopener" title="Open full-size diagram"><img loading="lazy" width="3200" height="2080" src="/images/projects/cerebel.png" alt="Cerebel system architecture: upper layer (multimodal foundation model), middle layer Cerebel (action generator, forward model, selection and correction), lower layer (robot-specific safety)"></a></figure>
     <div class="pub-body">
-      <h3 class="pub-title">Cerebel <span class="status status-ongoing">Ongoing</span></h3>
+      <h4 class="pub-title">Cerebel <span class="status status-ongoing">Ongoing</span></h4>
       <p>Cerebel explores hierarchical robot control inspired by the mammalian motor system, where the cortex plans, the cerebellum and basal ganglia coordinate and select movements, and the spinal cord provides reflexes and protection. It is the middle layer of a three-level system in which each layer runs at its own rate and owns its own job.</p>
       <ul class="architecture">
         <li><strong>Upper layer</strong> — a multimodal foundation model that understands instructions, decomposes tasks, and interacts with people. It is swappable by design, so users can choose which model to use.</li>
@@ -71,9 +71,9 @@ date: 2026-06-06 00:00:00
   </article>
   <h3 class="group-label">Research Preparation</h3>
   <article id="diffusion-policy" class="pub">
-    <figure class="pub-media" data-label="Push-T"><img loading="lazy" src="/images/projects/pusht-rollout.gif" alt="Successful Push-T rollout of the reproduced Diffusion Policy"></figure>
+    <figure class="pub-media" data-label="Push-T"><picture><source media="(prefers-reduced-motion: reduce)" srcset="/images/projects/pusht-rollout-still.png"><img loading="lazy" width="240" height="240" src="/images/projects/pusht-rollout.gif" alt="Successful Push-T rollout of the reproduced Diffusion Policy"></picture></figure>
     <div class="pub-body">
-      <h3 class="pub-title">Diffusion Policy on Push-T <span class="status status-reproduction">Reproduction</span></h3>
+      <h4 class="pub-title">Diffusion Policy on Push-T <span class="status status-reproduction">Reproduction</span></h4>
       <p>A from-scratch reproduction of Diffusion Policy (Chi et al., RSS 2023) on the Push-T task with state observations, written to understand the method end to end. This is a reproduction of published work, not a new method.</p>
       <ul class="metrics">
         <li><strong>Success rate:</strong> ~80% over 50 evaluation episodes after 20k training steps (state-based Push-T)</li>
@@ -91,9 +91,9 @@ date: 2026-06-06 00:00:00
     </div>
   </article>
   <article id="fetch-rl" class="pub">
-    <figure class="pub-media" data-label="Fetch RL"><img loading="lazy" src="/images/projects/fetch-push.gif" alt="Fetch arm performing the Push task"></figure>
+    <figure class="pub-media" data-label="Fetch RL"><picture><source media="(prefers-reduced-motion: reduce)" srcset="/images/projects/fetch-push-still.png"><img loading="lazy" width="320" height="320" src="/images/projects/fetch-push.gif" alt="Fetch arm performing the Push task"></picture></figure>
     <div class="pub-body">
-      <h3 class="pub-title">Reinforcement Learning on Fetch Tasks <span class="status status-self-study">Self-study</span></h3>
+      <h4 class="pub-title">Reinforcement Learning on Fetch Tasks <span class="status status-self-study">Self-study</span></h4>
       <p>Self-study exercises training a simulated Fetch robotic arm on goal-conditioned manipulation tasks (FetchReach and FetchPush) with SAC and TQC combined with Hindsight Experience Replay.</p>
       <ul class="tech-tags">
         <li>Reinforcement Learning</li>
@@ -111,7 +111,7 @@ date: 2026-06-06 00:00:00
   <article id="robomaster-autoaim" class="pub">
     <figure class="pub-media" data-label="Auto-Aim"><!-- <img loading="lazy" src="/images/projects/autoaim.jpg" alt="RoboMaster auto-aiming system"> --></figure>
     <div class="pub-body">
-      <h3 class="pub-title">RoboMaster Auto-Aiming System <span class="status status-completed">Completed</span></h3>
+      <h4 class="pub-title">RoboMaster Auto-Aiming System <span class="status status-completed">Completed</span></h4>
       <p>A real-time auto-aiming system for RoboMaster robots running on NVIDIA Jetson Orin Nano. It detects armor plates with YOLOv8, estimates pose with PnP, predicts motion with a Kalman filter, and applies ballistic compensation to produce yaw and pitch commands. Developed with the university team for the RoboMaster University League (2024–2025).</p>
       <ul class="tech-tags">
         <li>Computer Vision</li>
@@ -128,7 +128,7 @@ date: 2026-06-06 00:00:00
   <article id="biped-robot" class="pub">
     <figure class="pub-media" data-label="Wheel-Legged Biped"><!-- <img loading="lazy" src="/images/projects/biped-robot.jpg" alt="Wheel-legged biped robot"> --></figure>
     <div class="pub-body">
-      <h3 class="pub-title">Wheel-Legged Biped Robot: Modeling and Control <span class="status status-completed">Completed</span></h3>
+      <h4 class="pub-title">Wheel-Legged Biped Robot: Modeling and Control <span class="status status-completed">Completed</span></h4>
       <p>Modeling, control design, and simulation of a biped serial-leg robot with wheel actuation, covering forward kinematics, virtual model control, an inverted-pendulum model with LQR balance control, and Simscape Multibody verification. The controller was implemented on an STM32-based RoboMaster development board.</p>
       <ul class="tech-tags">
         <li>LQR</li>
@@ -146,7 +146,7 @@ date: 2026-06-06 00:00:00
   <article id="comm-node" class="pub">
     <figure class="pub-media" data-label="ROS2 ↔ STM32"><!-- <img loading="lazy" src="/images/projects/comm-node.png" alt="ROS2 to STM32 communication diagram"> --></figure>
     <div class="pub-body">
-      <h3 class="pub-title">STM32–ROS2 Serial Communication Node <span class="status status-completed">Completed</span></h3>
+      <h4 class="pub-title">STM32–ROS2 Serial Communication Node <span class="status status-completed">Completed</span></h4>
       <p>A ROS2 node that links the auto-aiming system to the robot's embedded controller. It subscribes to targeting data, packs it with a custom protocol, and sends it to an STM32 over USART.</p>
       <ul class="tech-tags">
         <li>ROS2</li>
